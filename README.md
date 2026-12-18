@@ -2,39 +2,31 @@
 
 **Computer Engineering Student | Developer | AI Enthusiast**
 
-I enjoy exploring new technologies and building projects that combine software, AI, and hardware.
-
-- 🎓 Computer Engineering Student
-- 🤖 Interested in AI, Machine Learning & Computer Vision
-- 💻 Exploring Software Development & Embedded Systems
-- 🌱 Always learning something new
 
 ---
+
 
 ## ୨୧ tech stack
 
 **Languages**
-
-
-
-
-
-\
-
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,js,ts&theme=light" />
+</p>
 
 **AI / Machine Learning**
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=light" />
+</p>
 
+**Web Development**
+<p>
+  <img src="https://skillicons.dev/icons?i=dotnet,nextjs,nestjs,html,css&theme=light" />
+</p>
 
-\
-
-
-**Web & Embedded**
-
-
-
-
-\
-
+**Embedded Systems & Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=arduino,git,github,vscode&theme=light" />
+</p>
 
 ---
 
