@@ -20,7 +20,7 @@
 
 **Web Development**
 <p>
-  <img src="https://skillicons.dev/icons?i=dotnet,nextjs,nestjs,html,css&theme=light" />
+  <img src="https://skillicons.dev/icons?i=dotnet,nextjs,nestjs,nodejs,,html,css&theme=light" />
 </p>
 
 **Embedded Systems & Tools**
