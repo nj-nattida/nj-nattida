@@ -1,6 +1,6 @@
 # hi, i'm nattida ♡
 
-**Computer Engineering Student | Developer | AI Enthusiast**
+**Computer Engineering Student**
 
 
 ---
