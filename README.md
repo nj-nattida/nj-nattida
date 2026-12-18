@@ -10,7 +10,7 @@
 
 **Languages**
 <p>
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,js,ts&theme=light" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,js&theme=light" />
 </p>
 
 **AI / Machine Learning**
@@ -20,7 +20,7 @@
 
 **Web Development**
 <p>
-  <img src="https://skillicons.dev/icons?i=dotnet,nextjs,nestjs,nodejs,,html,css&theme=light" />
+  <img src="https://skillicons.dev/icons?i=dotnet,nextjs,nestjs,nodejs,html,css&theme=light" />
 </p>
 
 **Embedded Systems & Tools**
